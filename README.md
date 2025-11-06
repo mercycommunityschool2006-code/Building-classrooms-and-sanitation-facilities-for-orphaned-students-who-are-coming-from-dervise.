@@ -1,0 +1,2 @@
+# Building-classrooms-and-sanitation-facilities-for-orphaned-students-who-are-coming-from-dervise.
+Mercy community school foundation is a nonprofit making organization dedicated to provide free education and support to orphaned students in Lusaka Zambia.we are appealing for financial assistance from well-wishers world wide to help us building classrooms and sanitation facilities.your partnership will help us to sponsor children education, pay b
